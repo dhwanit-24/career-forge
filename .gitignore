@@ -1,0 +1,21 @@
+node_modules/
+dist/
+server/uploads/
+server/data/
+server/.env
+.env
+DEMO-CREDENTIALS.md
+FEEDBACK.md
+*.log
+
+# kept on this machine only, never published
+# dev tools: Claude Code config and skills, the Alt+P Point tool
+.claude/
+CLAUDE.md
+skills-lock.json
+client/src/Pointer.jsx
+client/pointer.plugin.js
+# project documents
+docs/
+samples/
+Resume Builder Platform MERN Build Brief.docx
